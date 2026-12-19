@@ -18,8 +18,7 @@
  "Antievento": "📅 #numerodele# criar eventos aqui não é permitido.",
   "anticanal": "📅 #numerodele# proibido divulgação de canal.",
 
- "grupo": { "abrir": "🛠️ CONFIGURAR PARA ABRIR/FECHAR O GRUPO\n\n⬖ ${prefix}${command} 07:00/d → de manhã\n⬖ ${prefix}${command} 02:00/t → à tarde\n⬖ ${prefix}${command} 08:00/n → à noite\n⬖ ${prefix}${command} 02:00/m → na madrugada\n\n⚠️ Sufixos obrigatórios:\n/d = dia (manhã)\n/t = tarde\n/n = noite\n/m = madrugada",
- "fort": "❌ Formato inválido!\n\n📝 Use assim:\n${prefix}${command} 07:00/d\n\n📌 Períodos:\n/d = dia (manhã)\n/t = tarde\n/n = noite\n/m = madrugada"
+ "grupo": { "fort": "❌ Formato inválido!\n\n📝 Use assim (o mais fácil):\n${prefix}${command} 7\n${prefix}${command} 22\n${prefix}${command} 7:21 PM\n\n📌 Outros jeitos que funcionam:\n7:21 | 19:30 | 19h30 | 7 da manhã | 7 da noite\n7:00/d | 2:00/t | 8:00/n | 2:00/m (jeito antigo, ainda vale)\n\n💡 12 AM = meia-noite | 12 PM = meio-dia"
   
   }
   }

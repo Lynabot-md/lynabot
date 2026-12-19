@@ -266,6 +266,7 @@ return `​​​​​​​​​​​​​​​​​​​​​​​​
 𑣲 ${prefix}reiniciar • reiniciar bot
 𑣲 ${prefix}transmitir • mesagem 
 𑣲 ${prefix}poststatus • mesagem
+𑣲 ${prefix}atalho • add cmd cmd
 
 *﹏﹏﹏﹏﹏﹏﹏﹏﹏﹏﹏﹏﹏*
 

@@ -1,24 +1,22 @@
 {
   "name": "lyna-bot",
-  "version": "3.2.0",
+  "version": "3.2.1",
   "description": "🤖 Lyna Bot um poderoso bot de whatsApp criado para dominar os grupos",
   "author": "Velton",
   "type": "module",
   "main": "iniciar.js",
-  "url": "https://api.lotushops.com.br/",
   "canal": "120363312755389054@newsletter",
   "repository": {
     "type": "git",
-    "url": "https://github.com/Lynabot-md"
+    "url": "https://github.com/Lynabot-md/lynabot"
   },
 "scripts": {
     "start": "node --max-old-space-size=400 iniciar.js",
     "dev": "nodemon iniciar.js"
 },
   "dependencies": {
-    "@whiskeysockets/baileys": "^7.0.0-rc14",
     "@hapi/boom": "^10.0.1",
-    "assemblyai": "^4.16.1",
+    "baileys": "latest",
     "axios": "^1.13.1",
     "cfonts": "^3.3.1",
     "cheerio": "^1.0.0-rc.11",

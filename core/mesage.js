@@ -7,7 +7,7 @@
 
 
 // // MESAGEM DE ADV
- export const alerta = (sender, motivo1, motivo2) => `🙅‍♀️ O usuário @${sender.split('@')[0]} foi removido com sucesso após cometer a infração "${motivo1}" e ${motivo2} 👋`;
+ export const alerTa = (sender, motivo1, motivo2) => `🙅‍♀️ O usuário @${sender.split('@')[0]} foi removido com sucesso após cometer a infração "${motivo1}" e ${motivo2} 👋`;
  
 export const alerTaR = (sender, motivo2) => `⚠️ Vixi! Quebrou a regra *${motivo2}* Na próxima é BAN sem volta! Leia a descrição. @${sender.split('@')[0]}`;
 
@@ -29,6 +29,8 @@ export const artista = '🎤 Opaaa, você esqueceu de informar o nome do artista
 
 // mesagem do modo modozueira
  export const Zueira = (prefix) => `Opa! Este comando só pode ser utilizado com o modo modozueira ativado no grupo. Use: *${prefix}modozueira*`;
+ 
+  export const Contador = (prefix) => `📊 *O contador não está ativo nesse grupo.*\n\nPara puxar informação dos usuários, um ADM precisa ativar com *${prefix}contador*`;
 
 // // MENSAGENS D3 BAN
  export const bankk = (usuario) => { const responses = [`Foi tarde ${usuario} olha que ainda demorou 🙇`, `Até que enfim o grupo se livrou dessa praga ruim kkkk`, `${usuario} saiu. Ninguém viu mas todo mundo sentiu alívio....`, `Tchau, ${usuario}. A gente finge que vai sentir falta 👋`, `Finalmente uma boa notícia no grupo: ${usuario} foi de base 😂`]; return responses[Math.floor(Math.random() * responses.length)]; };
